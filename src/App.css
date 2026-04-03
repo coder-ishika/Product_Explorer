@@ -1,0 +1,159 @@
+/* App.css */
+
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+/* Container */
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  margin-bottom: 15px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Search Bar */
+.search-bar {
+  padding: 10px 15px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: #40a9ff;
+  box-shadow: 0 0 5px rgba(64, 169, 255, 0.5);
+}
+
+/* Loader and Error */
+.loader,
+.error {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Item List Grid */
+.item-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Item Card */
+.item-card {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+/* Image Container */
+.image-container {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+
+.image-container img:hover {
+  transform: scale(1.05);
+}
+
+/* Product Info */
+.item-card h3 {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 5px 0;
+  line-height: 1.2rem;
+}
+
+.price {
+  font-weight: bold;
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.ant-rate {
+  margin-top: 5px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .item-list {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .image-container {
+    height: 170px;
+  }
+
+  .search-bar {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .image-container {
+    height: 150px;
+  }
+
+  .description {
+    font-size: 0.85rem;
+  }
+
+  .price {
+    font-size: 0.95rem;
+  }
+}
